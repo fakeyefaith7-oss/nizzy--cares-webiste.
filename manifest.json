@@ -1,0 +1,16 @@
+{
+  "name": "Nizzy Boost",
+  "short_name": "Nizzy Boost",
+  "description": "Turn your flyer into a TikTok-ready video",
+  "start_url": "/nizzy--cares-webiste/boost.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff3b6b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
