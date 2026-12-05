@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nizzy Boost - Prototype</title>
+<style>
+*{box-sizing:border-box;font-family:Arial}body{margin:0;background:#f6f2fa;padding-bottom:80px}
+.header{background:#241639;color:white;padding:18px 16px;position:sticky;top:0}.header b{font-size:22px}.header span{color:#FFC107}
+.search{background:white;border-radius:20px;padding:10px 14px;margin-top:12px;color:#888}
+.cats{display:flex;gap:8px;overflow:auto;padding:12px 16px}.cats div{background:white;padding:8px 14px;border-radius:20px;white-space:nowrap;border:1px solid #eee}.cats .active{background:#241639;color:white}
+.card{background:white;margin:0 16px 14px;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.card img{width:100%;height:190px;object-fit:cover}.card .p{padding:14px}.btn{background:#25D366;color:white;border:none;padding:10px 14px;border-radius:20px;font-weight:bold;width:100%}
+.btn2{background:#241639;color:white;border:none;padding:14px;border-radius:14px;font-weight:bold;width:100%;font-size:16px}
+.input{width:100%;padding:12px;border:1px solid #ddd;border-radius:12px;margin:8px 0}
+.nav{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px 0;border-top:1px solid #eee}
+.nav div{text-align:center;font-size:12px;cursor:pointer}.nav .on{color:#6A1B9A;font-weight:bold}
+.page{display:none;padding:0 0 10px}.page.show{display:block}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 16px}.stat div{background:white;padding:14px;border-radius:14px;text-align:center}
+</style></head><body>
+<div class="header"><b>Nizzy <span>Boost</span></b> 🚀<div class="search">🔍 Search food, laundry, hair...</div></div>
+<div id="home" class="page show">
+<div class="cats"><div class="active">🔥 Trending</div><div>🍲 Food</div><div>👕 Laundry</div><div>💇 Hair</div><div>👗 Boutique</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"><div class="p"><b>Mama T's Kitchen</b><br>Best Jollof in Lagos - ₦2,500 • 👁️ 12.4K<br><br><button class="btn" onclick="alert('Opening WhatsApp for Mama T...')">Order on WhatsApp</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=800"><div class="p"><b>Bee Laundry</b><br>Wash & Iron - ₦1,800 • 👁️ 8.9K<br><br><button class="btn" onclick="alert('Opening WhatsApp for Bee Laundry...')">Order on WhatsApp</button></div></div>
+</div>
+<div id="create" class="page">
+<div style="padding:16px"><h2>Create Viral Video 🎬</h2>
+<p>1. Upload flyer/photo</p><input type="file" class="input">
+<p>2. Pick template</p><div class="cats"><div class="active">Food</div><div>Laundry</div><div>Hair</div></div>
+<p>3. Add price</p><input class="input" placeholder="e.g. ₦2,500">
+<p>4. WhatsApp number</p><input class="input" placeholder="e.g. 08130888451">
+<button class="btn2" onclick="alert('Your video is generating... 20 seconds! 🔥')">✨ CREATE VIRAL VIDEO</button>
+<p style="text-align:center;color:#666">Your video go ready to post for TikTok, WhatsApp & Reels</p></div>
+</div>
+<div id="wallet" class="page">
+<div style="padding:16px"><div style="background:#241639;color:white;padding:20px;border-radius:16px;text-align:center"><small>Total Earnings</small><h1 style="margin:5px 0">₦145,500</h1><small>+18.5% this week 📈</small></div><br>
+<div class="stat"><div><b>48.2K</b><br>Views</div><div><b>156</b><br>Orders</div><div><b>1,240</b><br>Followers</div><div><b>₦12,500</b><br>Today</div></div><br>
+<button class="btn2" onclick="alert('Withdrawal sent! Money go enter your bank in 24hrs')">WITHDRAW TO BANK</button></div>
+</div>
+<div class="nav">
+<div class="on" onclick="show('home',this)">🏠<br>Home</div>
+<div onclick="show('create',this)">➕<br>Create</div>
+<div onclick="show('wallet',this)">💰<br>Wallet</div>
+<div onclick="alert('Profile coming soon!')">👤<br>Profile</div>
+</div>
+<script>function show(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));document.getElementById(id).classList.add('show');document.querySelectorAll('.nav div').forEach(d=>d.classList.remove('on'));el.classList.add('on');window.scrollTo(0,0)}</script>
+</body></html>
